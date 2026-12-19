@@ -158,16 +158,7 @@ Target 4.0 -> Actual 3.89
   2-bit: 64 layers
 ```
 
-## Citation
 
-```bibtex
-@thesis{tssq2026,
-  title={Task-Specific Quantization for Edge Deployment},
-  author={Your Name},
-  year={2026},
-  school={Your University}
-}
-```
 
 ## License
 
